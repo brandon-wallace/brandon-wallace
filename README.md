@@ -15,4 +15,4 @@
 </a>
 </p>
 
-| [Support My Work](https://paypal.me/brandongwallace) |
+[Support My Work](https://paypal.me/brandongwallace)
