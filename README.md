@@ -2,7 +2,7 @@
 
 <h3 align="left">Languages and Tools:</h3>
 
-![My Skills](https://skillicons.dev/icons?i=linux,py,go,bash,vim,docker,js,html,css,postgres,sqlite,ai,git,postman,redis,regex,arduino)
+![My Skills](https://skillicons.dev/icons?i=linux,py,go,bash,cpp,vim,docker,js,html,css,postgres,sqlite,ai,git,postman,redis,regex,arduino)
 
 <h3 align="left">Connect:</h3>
 
